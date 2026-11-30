@@ -2,7 +2,7 @@
 
 ## About me
 
-<img src="assets/about.png" width="900" alt="Linux operations, release automation, and backend engineering">
+<img src="assets/about.png" width="560" alt="Linux operations, release automation, and backend engineering">
 
 I deploy and operate applications on Linux, package services with Docker, and automate production releases with GitHub Actions. I have a B.Sc. in Computer Engineering (Software) from Damghan University and a background in backend development and networking.
 
@@ -10,19 +10,19 @@ I deploy and operate applications on Linux, package services with Docker, and au
 
 ### [The Kitchen Boutique](https://github.com/MostafaFTV/E-commerce-backend-admin-dashboard)
 
-[![The Kitchen Boutique — project artwork](assets/project-tkb.png)](https://github.com/MostafaFTV/E-commerce-backend-admin-dashboard)
+<a href="https://github.com/MostafaFTV/E-commerce-backend-admin-dashboard"><img src="assets/project-tkb.png" width="560" alt="The Kitchen Boutique — project artwork"></a>
 
 Containerized a bilingual e-commerce platform with Docker Compose and deployed it to an Ubuntu VPS behind Nginx and Caddy. Automated production releases with GitHub Actions and GitHub Container Registry (GHCR). Built Laravel and MySQL APIs for orders, payments, and inventory.
 
 ### [Luna · AI Shopping Assistant](https://github.com/MostafaFTV/luna-ai-shopping-assistant)
 
-[![Luna · AI Shopping Assistant — project artwork](assets/project-luna.png)](https://github.com/MostafaFTV/luna-ai-shopping-assistant)
+<a href="https://github.com/MostafaFTV/luna-ai-shopping-assistant"><img src="assets/project-luna.png" width="560" alt="Luna · AI Shopping Assistant — project artwork"></a>
 
 Built a bilingual shopping assistant that uses LLM tool calling to recommend products from a live catalog. Implemented conversation memory, recommendation validation, and API cost controls. Integrated Luna and its scheduled jobs into the Docker-based Ubuntu production environment.
 
 ### [Network Intrusion Detection with Reinforcement Learning](https://github.com/MostafaFTV/Network-Intrusion-Detection-with-RL)
 
-[![Network Intrusion Detection with Reinforcement Learning — project artwork](assets/project-network.png)](https://github.com/MostafaFTV/Network-Intrusion-Detection-with-RL)
+<a href="https://github.com/MostafaFTV/Network-Intrusion-Detection-with-RL"><img src="assets/project-network.png" width="560" alt="Network Intrusion Detection with Reinforcement Learning — project artwork"></a>
 
 Built a Python prototype using PPO to detect patterns associated with DDoS, brute-force attacks, and port scanning in the KDD99 dataset. Used PCA for dimensionality reduction and built a Streamlit dashboard for the project.
 
@@ -79,8 +79,8 @@ Network+ fundamentals · Basic network troubleshooting
 
 ## Certifications
 
-<a href="https://hamrah.academy/certificate/J7U5YEXMDZ3L?lang=FA&status=PDF"><img src="assets/cert-devops.png" width="325" alt="DevOps Fundamentals · Hamrah Academy"></a>
-<a href="https://www.sololearn.com/certificates/CT-CE2UUVJ8"><img src="assets/cert-python.png" width="325" alt="Python Fundamentals · SoloLearn"></a>
+<a href="https://hamrah.academy/certificate/J7U5YEXMDZ3L?lang=FA&status=PDF"><img src="assets/cert-devops.png" width="260" alt="DevOps Fundamentals · Hamrah Academy"></a>
+<a href="https://www.sololearn.com/certificates/CT-CE2UUVJ8"><img src="assets/cert-python.png" width="260" alt="Python Fundamentals · SoloLearn"></a>
 
 ## Contact
 
